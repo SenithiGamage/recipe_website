@@ -1,0 +1,51 @@
+.header {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.main_wording {
+    font-weight: 400;
+}
+
+.highlight {
+    color: rgb(238, 167, 74);
+}
+
+.meal-card-custom {
+    height: 100%;
+}
+
+.meal-card-custom img {
+    object-fit: cover; 
+}
+
+#meal-details-view {
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+.filter-dropdown {
+    background-color: rgb(243, 222, 195);
+    color: #212529; 
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    border: 1px solid #ced4da; 
+    border-radius: .5rem; 
+
+    transition: all 0.2s ease-in-out;
+    
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05); 
+}
+
+.filter-dropdown:hover {
+    border-color: #a0a8b1; 
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.filter-dropdown:focus {
+    border-color: #86b7fe; 
+    box-shadow: 0 0 0 .25rem rgba(13, 110, 253, .25); 
+    outline: 0;
+}
+
+@media (max-width: 576px) {
+    .filter-dropdown { width: 100% !important; margin-bottom: 10px; }
+}
