@@ -11,6 +11,90 @@
 </head>
 
 <body>
+    <header class="p-3 text-bg-light">
+        <div class="container header">
+            <div class="d-flex flex-wrap align-items-center justify-content-center justify-content-lg-start">
+                <ul class="nav col-12 col-lg-auto me-lg-auto mb-2 justify-content-center mb-md-0">
+                    <li><a href="index.html" class="nav-link px-2 text-black">Home</a></li>
+                    <li><a href="#" class="nav-link px-2 text-black">About</a></li>
+                    <li><a href="#" class="nav-link px-2 text-black">Recipes</a></li>
+                    <li><a href="#" class="nav-link px-2 text-black">Contact</a></li>
+                    <li><a href="#" class="nav-link px-2 text-black">FAQs</a></li>
+                </ul>
+                <form id="search-form" class="col-12 col-lg-auto mb-3 mb-lg-0 me-lg-3 d-flex gap-2" role="search">
+                    <input type="search" class="form-control form-control-dark text-bg-light"
+                        placeholder="Search Meal or Ingredient..." aria-label="Search" id="meal-input">
+                    <button id="search-btn" class="btn btn-warning btn-md px-4" type="submit">Search</button>
+                </form>
+            </div>
+        </div>
+    </header>
+
+    <div class="p-4 p-md-5 mb-4 rounded text-body-emphasis bg-body-secondary text-start d-flex">
+        <div class="col-lg-4 mx-auto">
+            <h1 class="display-5 fst-italic main_wording">EXPLORE<br><span class="highlight">Culinary</span> Insights</h1>
+            <p class="lead my-3">Find thousands of recipes from around the world.</p>
+            <button id="random-btn" class="btn btn-warning btn-lg px-4">Discover a Meal</button>
+        </div>
+        <div>
+            <img src="assets/img/img2.jpg" alt="" height="200">
+        </div>
+    </div>
+
+    <div class="container py-3">
+        <h2 class="text-center mb-4 fst-italic">Browse <span class="highlight">Recipes</span></h2>
+        <div class="d-flex gap-3 justify-content-center flex-wrap">
+            <select id="category-select" class="form-select w-auto filter-dropdown">
+                <option value="">-- Filter by Category --</option>
+            </select>
+            <select id="area-select" class="form-select w-auto filter-dropdown">
+                <option value="">-- Filter by Area (Cuisine) --</option>
+            </select>
+        </div>
+    </div>
+
+    <main class="container py-3">
+        <h2 id="results-title" class="mb-4 fst-italic">Latest <span class="highlight">Recipes</span></h2>
+        <div id="meal-results" class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4">
+        </div>
+
+        <div id="meal-details-view" class="py-3" style="display: none;">
+        </div>
+
+    </main>
+
+    <footer class="container-fluid py-5 bg-black">
+    <div class="container">
+        
+        <div class="row border-bottom pb-4 mb-4">
+            
+            <div class="col-md-7 d-none d-md-block"></div>
+
+            <div class="col-6 col-md-2 mb-3 text-light">
+                <h5>Company</h5>
+                <ul class="nav flex-column">
+                    <li class="nav-item mb-2"><a href="index.html" class="nav-link p-0 text-light">Home</a></li>
+                    <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-light">About</a></li>
+                    <li class="nav-item mb-2"><a href="recipes.html" class="nav-link p-0 text-light">Recipes</a></li>
+                </ul>
+            </div>
+
+            <div class="col-6 col-md-3 mb-3 text-light">
+                <h5>Suport</h5>
+                <ul class="nav flex-column">
+                    <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-light">Contact</a></li>
+                    <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-light">FAQs</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-12 text-center">
+                <p class="text-light m-0">copyright©2025<span class="highlight">Recipes</span>.All rights reserved</p>
+            </div>
+        </div>
+    </div>
+</footer>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
         integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
